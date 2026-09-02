@@ -1,2 +1,2 @@
 # e-commerce
-e-commerce website fo shopping purpose
+e-commerce website for shopping purpose
